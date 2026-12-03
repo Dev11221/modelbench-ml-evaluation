@@ -1,0 +1,14 @@
+services:
+  modelbench:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DATA_DIR: /app/backend/storage
+      MAX_UPLOAD_MB: 25
+      CORS_ORIGINS: http://localhost:8000
+    volumes:
+      - modelbench_data:/app/backend/storage
+    restart: unless-stopped
+volumes:
+  modelbench_data:
