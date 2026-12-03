@@ -12,6 +12,19 @@
 - Responsive React + TypeScript + Tailwind light interface, FastAPI REST API and Docker Compose persistent volume.
 - Two synthetic sample datasets for binary and multiclass demos.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/overview.png" alt="ModelBench overview" width="480"></td>
+    <td><img src="docs/screenshots/datasets.png" alt="Dataset library" width="480"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/new-experiment.png" alt="New experiment setup" width="480"></td>
+    <td><img src="docs/screenshots/history.png" alt="Experiment history" width="480"></td>
+  </tr>
+</table>
+
 ## Run with Docker
 
 Requirements: Docker Engine/Desktop with Compose. From this folder:
